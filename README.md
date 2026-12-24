@@ -44,8 +44,8 @@ Pool Master TV puts a full-size pool table on your Android TV and makes everyone
 ### Phones, remote or controller
 
 - **Nothing to install:** The controls open in the phone's browser, on Android and iPhone, and fit on one screen with no scrolling. Android phones buzz on your turn, on hits and when you win.
-- **Back where you were:** A locked phone or a lost signal puts you straight back in your seat. Press I'm away and the computer plays for you until you're back.
-- **No phone needed:** Every screen and game works with the TV remote and with a Bluetooth game controller.
+- **Back where you were:** A locked phone or a lost signal puts you straight back in your seat, and the room keeps the same code from one visit to the next. Press I'm away and the computer plays for you until you're back.
+- **No phone needed:** Every screen and game works with the TV remote and with a Bluetooth game controller. With two controllers, each moves only its own player's cue.
 
 ### Kept for every player
 
