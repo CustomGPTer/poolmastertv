@@ -1,10 +1,8 @@
-Pool Master TV 1.2.0: every foul explained, and a new way to set your spin.
+Pool Master TV 1.2.1: the cue stays where you hold it, and phones show every shot from the start.
 
-- **Fouls say what they were.** The TV and the phones say exactly what went wrong, in the terms of the game you're playing, then who has ball in hand or whose turn it is. The computer waits while you read.
-- **See what to hit.** In 9-ball and 10-ball the next ball is ringed until the cue is aimed at it. In the 8-ball games your own balls are ringed as your turn starts.
-- **Spin at a touch.** On your phone, touch the cue ball and it grows. Slide the ring to where you want to strike, let go, and it's set.
-- **A shot clock.** Choose 30, 45 or 60 seconds a shot when you set up, or leave it off. It runs round the player's picture, and running out is a foul.
-- **A white glove** holds the cue ball whenever it can be moved.
+- **Aim by holding the cue.** On your phone, drag from behind the cue ball and the cue turns with your finger. It no longer swings round to point at where you touched. Touches in front of the cue ball leave your aim alone.
+- **The whole shot on your phone.** The phone waited while the TV worked out the entire shot, so on many TVs its picture joined in part-way. Now it starts with the TV and shows everything.
+- **Steadier on poor Wi-Fi.** If a message is late, the phone plays a touch faster until it has caught up, and nothing is skipped.
 
 Everything saved on the TV stays when you update.
 
