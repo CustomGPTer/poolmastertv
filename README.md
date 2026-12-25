@@ -17,7 +17,7 @@ Pool Master TV puts a full-size pool table on your Android TV and makes everyone
 ### The table on the TV, the cue in your hand
 
 - **The whole table at a glance:** A large table with the aim line, whose turn it is, the score and the ball return, readable from the sofa and sharp on a 4K TV.
-- **A phone that feels like a cue:** Your phone shows the table from above. Drag to aim, use the arrows for tiny turns, touch the cue ball for spin, and pull the slider back as far as you want to hit it.
+- **A phone that feels like a cue:** Your phone shows the table from above. Drag to aim, use the arrows for tiny turns, touch the cue ball and slide the ring for spin, and pull the slider back as far as you want to hit it.
 - **Real ball physics:** Built on Pool Master's engine from the phone: sliding, rolling, cushions, spin and throw, with balls that turn as they roll, drop into the pockets and come round to the return.
 - **See it again:** Watch the last shot again at full speed, in slow motion, close up or one picture at a time.
 
@@ -27,6 +27,8 @@ Pool Master TV puts a full-size pool table on your Android TV and makes everyone
 - **UK pool:** World Rules, International Rules and Blackball, with reds and yellows.
 - **Killer:** Three lives each. Miss and you lose one.
 - **A guide for each:** Every rule set is explained on the TV, and the table tells you when it's your choice after a foul or an illegal break.
+- **Fouls explained:** The TV and the phones say exactly what a foul was in the game you're playing, then who has ball in hand. The ball you have to hit is ringed.
+- **Shot clock:** 30, 45 or 60 seconds a shot, or none at all. Running out is a foul.
 
 ### Competitions for up to eight
 
