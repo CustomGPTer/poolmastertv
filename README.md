@@ -17,7 +17,7 @@ Pool Master TV puts a full-size pool table on your Android TV and makes everyone
 ### The table on the TV, the cue in your hand
 
 - **The whole table at a glance:** A large table with the aim line, whose turn it is, the score and the ball return, readable from the sofa and sharp on a 4K TV.
-- **A phone that feels like a cue:** Your phone shows the table from above. Drag to aim, use the arrows for tiny turns, touch the cue ball and slide the ring for spin, and pull the slider back as far as you want to hit it.
+- **A phone that feels like a cue:** Your phone shows the table from above. Drag the cue to aim, use the arrows for tiny turns, touch the cue ball and slide the ring for spin, and pull the slider back as far as you want to hit it.
 - **Real ball physics:** Built on Pool Master's engine from the phone: sliding, rolling, cushions, spin and throw, with balls that turn as they roll, drop into the pockets and come round to the return.
 - **See it again:** Watch the last shot again at full speed, in slow motion, close up or one picture at a time.
 
