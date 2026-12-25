@@ -1,8 +1,8 @@
-Pool Master TV 1.2.1: the cue stays where you hold it, and phones show every shot from the start.
+Pool Master TV 1.2.2: balls roll and spin on your phone, and the white has a red spot.
 
-- **Aim by holding the cue.** On your phone, drag from behind the cue ball and the cue turns with your finger. It no longer swings round to point at where you touched. Touches in front of the cue ball leave your aim alone.
-- **The whole shot on your phone.** The phone waited while the TV worked out the entire shot, so on many TVs its picture joined in part-way. Now it starts with the TV and shows everything.
-- **Steadier on poor Wi-Fi.** If a message is late, the phone plays a touch faster until it has caught up, and nothing is skipped.
+- **Balls that turn, on your phone too.** Numbers and stripes roll with the ball and stop wherever they land, exactly as on the TV, so a number can end up on its side or out of sight. They no longer face you all the time.
+- **A red spot on the white.** Watch it to see draw, follow and side spin, on the TV and on your phone. Six red spots or a plain white are still there under Equipment > Cue ball.
+- **Prefer numbers that always face you?** Turn on the high-contrast ball numbers in Settings.
 
 Everything saved on the TV stays when you update.
 
