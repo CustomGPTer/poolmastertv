@@ -1,8 +1,9 @@
-Pool Master TV 1.2.2: balls roll and spin on your phone, and the white has a red spot.
+Pool Master TV 1.2.3: put right for people joining on an older phone.
 
-- **Balls that turn, on your phone too.** Numbers and stripes roll with the ball and stop wherever they land, exactly as on the TV, so a number can end up on its side or out of sight. They no longer face you all the time.
-- **A red spot on the white.** Watch it to see draw, follow and side spin, on the TV and on your phone. Six red spots or a plain white are still there under Equipment > Cue ball.
-- **Prefer numbers that always face you?** Turn on the high-contrast ball numbers in Settings.
+- Phones with an older browser show the table again. Only the balls and the cue could be seen.
+- On those phones, the TV pad has its arrows and OK button back, and the pictures to choose from are no longer squashed.
+
+It affected iPhones that stop at iOS 15, such as the 6s and 7, and Android browsers from before late 2022. Nothing changes on newer phones or on the TV.
 
 Everything saved on the TV stays when you update.
 
